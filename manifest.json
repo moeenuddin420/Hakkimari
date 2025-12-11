@@ -1,0 +1,23 @@
+{
+    "name": "G-ZONE ESPORTS",
+    "short_name": "G-ZONE",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0f172a",
+    "theme_color": "#0f172a",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "https://static.vecteezy.com/system/resources/thumbnails/048/804/639/small/demon-half-skull-mascot-png.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "https://static.vecteezy.com/system/resources/thumbnails/048/804/639/small/demon-half-skull-mascot-png.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}
